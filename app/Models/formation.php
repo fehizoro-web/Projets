@@ -1,18 +1,23 @@
 <?php
 
 namespace App\Models;
+
+use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
 
-class formation extends Model
+class Formation extends Model
 {
     use HasFactory;
-    
-     protected $table = 'formation';
+
+    protected $table = 'formations';
 
     protected $fillable = [
         'nom',
         'module',
-        'prix'
+        'prix',
+    ];
+
+    protected $casts = [
+        'prix' => 'decimal:2',
     ];
 }
-

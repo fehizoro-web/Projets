@@ -39,4 +39,9 @@ class Paiement extends Model
     {
         return $this->mode_paiement === 'virement';
     }
+
+    public function suivis()
+{
+    return $this->hasMany(Suivi::class);
+}
 }

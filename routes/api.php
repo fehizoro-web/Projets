@@ -20,18 +20,35 @@ Route::middleware('auth:sanctum')->group(function () {
 
 
 // formation
-    Route::get('/formation', [App\Http\Controllers\FormationController::class, 'index']);
-    Route::post('/formation', [App\Http\Controllers\FormationController::class, 'store']);
-    Route::get('/formation/{id}', [App\Http\Controllers\FormationController::class, 'show']);
-    Route::put('/formation/{id}', [App\Http\Controllers\FormationController::class, 'update']);
-    Route::delete('/formation/{id}', [App\Http\Controllers\FormationController::class, 'destroy']);
-
-
+Route::get('/formations', [App\Http\Controllers\FormationController::class, 'index']);
+Route::post('/formations', [App\Http\Controllers\FormationController::class, 'store']);
+Route::get('/formations/{id}', [App\Http\Controllers\FormationController::class, 'show']);
+Route::put('/formations/{id}', [App\Http\Controllers\FormationController::class, 'update']);
+Route::delete('/formations/{id}', [App\Http\Controllers\FormationController::class, 'destroy']);
 
 
 //   Paiement
-Route::get('/paiement', [App\Http\Controllers\PaiementController::class, 'index']);
-Route::post('/paiement', [App\Http\Controllers\PaiementController::class, 'store']);
-Route::get('/paiement/{id}', [App\Http\Controllers\PaiementController::class, 'show']);
-Route::put('/paiement/{id}', [App\Http\Controllers\PaiementController::class, 'update']);
-Route::delete('/paiement/{id}', [App\Http\Controllers\PaiementController::class, 'destroy']);
+Route::get('/paiements', [App\Http\Controllers\PaiementController::class, 'index']);
+Route::post('/paiements', [App\Http\Controllers\PaiementController::class, 'store']);
+Route::get('/paiements/{id}', [App\Http\Controllers\PaiementController::class, 'show']);
+Route::put('/paiements/{id}', [App\Http\Controllers\PaiementController::class, 'update']);
+Route::delete('/paiements/{id}', [App\Http\Controllers\PaiementController::class, 'destroy']);
+
+
+// inscription
+Route::get('/inscriptions', [App\Http\Controllers\InscriptionController::class, 'index']);
+Route::post('/inscriptions', [App\Http\Controllers\InscriptionController::class, 'store']);
+Route::get('/inscriptions/{id}', [App\Http\Controllers\InscriptionController::class, 'show']);
+Route::put('/inscriptions/{id}', [App\Http\Controllers\InscriptionController::class, 'update']);
+Route::delete('/inscriptions/{id}', [App\Http\Controllers\InscriptionController::class, 'destroy']);
+
+
+// Suivi
+Route::get('/suivis', [App\Http\Controllers\SuiviController::class, 'index']);
+Route::post('/suivis', [App\Http\Controllers\SuiviController::class, 'store']);
+Route::get('/suivis/{id}', [App\Http\Controllers\SuiviController::class, 'show']);
+Route::put('/suivis/{id}', [App\Http\Controllers\SuiviController::class, 'update']);
+Route::delete('/suivis/{id}', [App\Http\Controllers\SuiviController::class, 'destroy']);
+
+
+
